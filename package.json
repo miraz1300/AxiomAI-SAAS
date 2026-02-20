@@ -50,7 +50,7 @@
     "@types/node": "^20.17.30",
     "@vitejs/plugin-vue": "^5.2.3",
     "autoprefixer": "^10.4.21",
-    "axios": "^1.8.4",
+    "axios": "^1.13.5",
     "crypto-js": "^4.2.0",
     "eslint": "8.56.0",
     "less": "^4.2.2",
